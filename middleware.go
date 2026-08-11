@@ -1,8 +1,7 @@
 package httplog
 
 import (
-	"context"
-	"log/slog"
+		"log/slog"
 	"net/http"
 	"time"
 )
